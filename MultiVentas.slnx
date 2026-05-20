@@ -1,0 +1,31 @@
+<Solution>
+  <Folder Name="/1.Shared/">
+    <Project Path="src/Shared/MultiVentas.Shared.DTOs/MultiVentas.Shared.DTOs.csproj" />
+  </Folder>
+  <Folder Name="/2.Services/" />
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/" />
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/A.Domain/">
+    <Project Path="src/Services/Modulo 1 - Facturacion/MultiVentas.Facturacion.Domain/MultiVentas.Facturacion.Domain.csproj" />
+  </Folder>
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/B.Core/">
+    <Project Path="src/Services/Modulo 1 - Facturacion/MultiVentas.Facturacion.Core/MultiVentas.Facturacion.Core.csproj" />
+  </Folder>
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/C.Persistence/">
+    <Project Path="src/Services/Modulo 1 - Facturacion/MultiVentas.Facturacion.Persistence/MultiVentas.Facturacion.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/D.Api/">
+    <Project Path="src/Services/Modulo 1 - Facturacion/MultiVentas.Facturacion.API/MultiVentas.Facturacion.API.csproj" />
+  </Folder>
+  <Folder Name="/2.Services/Modulo 1 - Facturacion/F.Worker/">
+    <Project Path="src/Services/Modulo 1 - Facturacion/MultiVentas.Facturacion.Worker/MultiVentas.Facturacion.Worker.csproj" />
+  </Folder>
+  <Folder Name="/3.ApitGateway/" />
+  <Folder Name="/4.Frontend/">
+    <Project Path="src/Services/Frontend/MultiVentas.WEB/MultiVentas.WEB.csproj" />
+  </Folder>
+  <Folder Name="/5.Docs/">
+    <File Path="docs/00-indice.md" />
+    <File Path="docs/00-Leeme.md" />
+    <File Path="docs/01-commits-log.md" />
+  </Folder>
+</Solution>
